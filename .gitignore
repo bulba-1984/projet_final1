@@ -1,0 +1,11 @@
+# Node / NPM (si besoin)
+node_modules/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Autres fichiers temporaires
+*.tmp

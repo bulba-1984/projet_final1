@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projet Final — ⚓ YFZ 2025 Bulba</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="frame">
+    <header class="topbar">
+      <div class="left">
+        <div class="logo">⚓</div>
+        <div class="brand">
+          <div class="h1">Projet Final</div>
+          <div class="h2">Micro-apps • Neon glass • API search</div>
+        </div>
+      </div>
+      <div class="right">
+  <button id="themeToggle" class="ghost">🌙 / ☀️</button>
+        <div class="theme">Thème : auto</div>
+        <div class="author">⚓ YFZ 2025 Bulba</div>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- TODO -->
+      <section class="card" id="todo">
+        <div class="inner">
+          <h3>📝 To-Do</h3>
+          <form id="todoForm" onsubmit="return false;" class="controls">
+            <input id="taskInput" placeholder="Ajouter une tâche et Entrée" />
+            <button id="addTask">Ajouter</button>
+          </form>
+          <ul id="taskList" class="list" aria-live="polite"></ul>
+          <div class="card-foot">
+            <span id="todoCount">0 tâches</span>
+            <div>
+              <button id="clearDone" class="ghost">Effacer terminées</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MUSIC -->
+      <section class="card" id="music">
+        <div class="inner">
+          <h3>🎵 Musique (iTunes)</h3>
+          <div class="controls">
+            <input id="musicSearch" placeholder="Titre ou artiste..." />
+            <button id="searchMusic">Rechercher</button>
+          </div>
+          <div id="musicResults" class="results" aria-live="polite"></div>
+          <div class="card-foot">
+            <small>iTunes Search API</small>
+            <button id="playFirst" class="ghost">▶ Play preview (if any)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOVIES -->
+      <section class="card" id="movies">
+        <div class="inner">
+          <h3>🎬 Films (OMDb)</h3>
+          <div class="controls">
+            <input id="movieSearch" placeholder="Titre de film..." />
+            <button id="searchMovie">Rechercher</button>
+          </div>
+          <div id="movieResults" class="results" aria-live="polite"></div>
+          <div class="card-foot">
+            <small>OMDb API (clé requise)</small>
+            <button id="randMovie" class="ghost">Suggestion</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bottombar">
+      <div>⚓ YFZ 2025 Bulba — Projet Final</div>
+      <div class="meta">Design • Neon glassmorphism • API search</div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
